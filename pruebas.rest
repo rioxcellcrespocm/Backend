@@ -1,0 +1,36 @@
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "usuario": "test","password": "1234"}
+
+###
+
+GET http://localhost:3000/recetas
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTc5ZTYwNTEyZGE1OWVmNDE2YmQ0MSIsImlhdCI6MTc3Njc4ODcwNX0.c9t_2-EpNYENmvIrIlTPoFQK-A20iwZaIsMvXtaF2dc
+
+###
+POST http://localhost:3000/recetas
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTc5ZTYwNTEyZGE1OWVmNDE2YmQ0MSIsImlhdCI6MTc3Njc4ODcwNX0.c9t_2-EpNYENmvIrIlTPoFQK-A20iwZaIsMvXtaF2dc
+
+{
+  "titulo": "Pasta",
+  "descripcion": "Muy rica",
+  "ingredientes": ["pasta", "queso"],
+  "pasos": ["hervir", "mezclar"]
+}
+
+###
+DELETE http://localhost:3000/recetas/69e7b41ec159f21c8d4bd9f9
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTc5ZTYwNTEyZGE1OWVmNDE2YmQ0MSIsImlhdCI6MTc3Njc4ODcwNX0.c9t_2-EpNYENmvIrIlTPoFQK-A20iwZaIsMvXtaF2dc
+
+###
+PATCH http://localhost:3000/recetas/69e7b41ec159f21c8d4bd9f9
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTc5ZTYwNTEyZGE1OWVmNDE2YmQ0MSIsImlhdCI6MTc3Njc4ODcwNX0.c9t_2-EpNYENmvIrIlTPoFQK-A20iwZaIsMvXtaF2dc
+
+{
+  "titulo": "Pasta mejorada"
+}
+  
